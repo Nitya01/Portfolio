@@ -1,7 +1,7 @@
 
   # Personal Portfolio Website
 
-  This is a code bundle for Personal Portfolio Website. The original project is available at https://www.figma.com/design/38v2v1fCgH4zLSxJzXThj2/Personal-Portfolio-Website.
+  This is a code bundle for Personal Portfolio Website.
 
   ## Running the code
 
